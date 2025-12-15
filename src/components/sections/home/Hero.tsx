@@ -17,7 +17,7 @@ import { useSmartNavigation } from '@/hooks/useSmartNavigation';
 import { useState, useEffect } from 'react';
 
 const DEFAULT_HERO = {
-  headline: 'Transform Your Financial Future with Next-Gen Technology',
+  headline: 'Test Your Financial Future with Next-Gen Technology',
   subheadline:
     'Streamline payments, optimize investments, and scale your business with our comprehensive fintech platform trusted by over 10,000 companies worldwide.',
   primaryCtaText: 'Get Started Today',
